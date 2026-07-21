@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>حجوزاتي - احجزلي</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="/" class="brand">احجز<span>لي</span></a>
+    <div class="nav-links">
+      <a href="/index.html">الرئيسية</a>
+      <a href="/doctor-login.html" class="btn-primary">دخول الأطباء</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container" style="margin-top: 30px; max-width: 720px;">
+  <div class="panel">
+    <h2>عرض حجوزاتي</h2>
+    <div class="form-row">
+      <div class="form-group">
+        <label>رقم الهاتف الذي تم الحجز به</label>
+        <input type="text" id="phoneInput" placeholder="مثال: 01012345678" />
+      </div>
+      <div class="form-group" style="align-self: flex-end;">
+        <button class="btn btn-primary" id="searchBtn">بحث</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="bookingsResult"></div>
+</div>
+
+<script src="/js/common.js"></script>
+<script src="/js/my-bookings.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "d1",
+    "username": "dr_ahmed",
+    "password": "1234",
+    "name": "د. أحمد محمود",
+    "specialty": "أمراض القلب",
+    "city": "القاهرة",
+    "clinic": "عيادة القلب - مدينة نصر",
+    "price": 300,
+    "rating": 4.8,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=ahmed"
+  },
+  {
+    "id": "d2",
+    "username": "dr_sara",
+    "password": "1234",
+    "name": "د. سارة عبد الله",
+    "specialty": "جلدية",
+    "city": "الإسكندرية",
+    "clinic": "مركز الجلدية والتجميل",
+    "price": 250,
+    "rating": 4.6,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=sara"
+  },
+  {
+    "id": "d3",
+    "username": "dr_khaled",
+    "password": "1234",
+    "name": "د. خالد إبراهيم",
+    "specialty": "عظام",
+    "city": "القاهرة",
+    "clinic": "عيادات العظام التخصصية",
+    "price": 350,
+    "rating": 4.9,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=khaled"
+  },
+  {
+    "id": "d4",
+    "username": "dr_mona",
+    "password": "1234",
+    "name": "د. منى الشريف",
+    "specialty": "أطفال",
+    "city": "الجيزة",
+    "clinic": "عيادة الأطفال - المهندسين",
+    "price": 200,
+    "rating": 4.7,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=mona"
+  },
+  {
+    "id": "d5",
+    "username": "dr_youssef",
+    "password": "1234",
+    "name": "د. يوسف حسن",
+    "specialty": "أسنان",
+    "city": "الإسكندرية",
+    "clinic": "مركز ابتسامة لطب الأسنان",
+    "price": 220,
+    "rating": 4.5,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=youssef"
+  },
+  {
+    "id": "d6",
+    "username": "dr_laila",
+    "password": "1234",
+    "name": "د. ليلى Hassan",
+    "specialty": "نساء وولادة",
+    "city": "القاهرة",
+    "clinic": "مركز المرأة والصحة",
+    "price": 280,
+    "rating": 4.8,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=laila"
+  },
+  {
+    "id": "d7",
+    "username": "dr_kareem",
+    "password": "1234",
+    "name": "د. كريم علي",
+    "specialty": "أعصاب",
+    "city": "الجيزة",
+    "clinic": "مركز الأعصاب والطب النفسي",
+    "price": 320,
+    "rating": 4.7,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=kareem"
+  },
+  {
+    "id": "d8",
+    "username": "dr_nadia",
+    "password": "1234",
+    "name": "د. نادية مصطفوى",
+    "specialty": "عيون",
+    "city": "الإسكندرية",
+    "clinic": "مركز العيون المتقدم",
+    "price": 270,
+    "rating": 4.9,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=nadia"
+  },
+  {
+    "id": "d9",
+    "username": "dr_hassan",
+    "password": "1234",
+    "name": "د. حسن Ibrahim",
+    "specialty": "أنف وأذن وحنجرة",
+    "city": "القاهرة",
+    "clinic": "مركز الأنف والأذن والحنجرة",
+    "price": 260,
+    "rating": 4.6,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=hassan"
+  },
+  {
+    "id": "d10",
+    "username": "dr_aya",
+    "password": "1234",
+    "name": "د. آية محمود",
+    "specialty": "تغذية وعلاج طبيعي",
+    "city": "الجيزة",
+    "clinic": "مركز التغذية واللياقة",
+    "price": 200,
+    "rating": 4.8,
+    "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=aya"
+  }
+]

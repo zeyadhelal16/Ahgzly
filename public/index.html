@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>احجزلي - احجز موعدك مع أفضل الأطباء</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="/" class="brand">احجز<span>لي</span></a>
+    <div class="nav-links">
+      <a href="/index.html">الرئيسية</a>
+      <a href="/my-bookings.html">حجوزاتي</a>
+      <a href="/doctor-login.html" class="btn-primary">دخول الأطباء</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <h1>ابحث واحجز موعدك مع أفضل الأطباء بسهولة</h1>
+  <p>منصة تتيح لك حجز الكشف مع دكتورك المفضل في ثوانٍ</p>
+
+  <div class="search-box">
+    <input type="text" id="searchQuery" placeholder="ابحث بالاسم أو التخصص..." />
+    <select id="specialtyFilter">
+      <option value="">كل التخصصات</option>
+    </select>
+    <select id="cityFilter">
+      <option value="">كل المدن</option>
+    </select>
+    <button id="searchBtn">بحث</button>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="section-title" id="resultsTitle">الأطباء المتاحون</h2>
+  <div class="doctor-grid" id="doctorGrid"></div>
+</div>
+
+<script src="/js/common.js"></script>
+<script src="/js/index.js"></script>
+</body>
+</html>

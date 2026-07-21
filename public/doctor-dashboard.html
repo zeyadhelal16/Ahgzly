@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>لوحة تحكم الطبيب - احجزلي</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="/" class="brand">احجز<span>لي</span></a>
+    <div class="nav-links">
+      <span id="doctorNameLabel" style="font-weight:700; color: var(--navy);"></span>
+      <button id="logoutBtn" class="btn-primary">تسجيل الخروج</button>
+    </div>
+  </div>
+</nav>
+
+<div class="container" style="margin-top: 30px;">
+
+  <!-- Stats -->
+  <div class="stats-row" id="statsRow"></div>
+
+  <!-- Tab Navigation -->
+  <div class="dash-tabs">
+    <button class="dash-tab active" data-tab="schedule">جدولة المواعيد</button>
+    <button class="dash-tab" data-tab="bookings">حجوزاتي</button>
+    <button class="dash-tab" data-tab="cancel">إلغاء المواعيد</button>
+  </div>
+
+  <!-- TAB 1: Schedule Appointments -->
+  <div class="dash-section active" id="section-schedule">
+    <div class="panel">
+      <h2>إضافة موعد جديد</h2>
+      <div class="form-row">
+        <div class="form-group">
+          <label>التاريخ</label>
+          <input type="date" id="newSlotDate" />
+        </div>
+        <div class="form-group">
+          <label>الوقت</label>
+          <input type="time" id="newSlotTime" />
+        </div>
+        <div class="form-group" style="align-self: flex-end;">
+          <button class="btn btn-primary" id="addSlotBtn">إضافة الموعد</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>مواعيدي المجدولة</h2>
+      <div class="date-tabs" id="scheduleDateTabs"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>الوقت</th>
+              <th>الحالة</th>
+              <th>التاريخ</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="scheduleTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 2: My Bookings -->
+  <div class="dash-section" id="section-bookings">
+    <div class="panel">
+      <h2>الحجوزات</h2>
+      <div class="date-tabs" id="bookingsDateTabs"></div>
+      <div id="bookingsList"></div>
+    </div>
+  </div>
+
+  <!-- TAB 3: Cancel Appointments -->
+  <div class="dash-section" id="section-cancel">
+    <div class="panel">
+      <h2>إلغاء المواعيد</h2>
+      <div class="date-tabs" id="cancelDateTabs"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>الوقت</th>
+              <th>الحالة</th>
+              <th>اسم المريض</th>
+              <th>الهاتف</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cancelTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="/js/common.js"></script>
+<script src="/js/doctor-dashboard.js"></script>
+</body>
+</html>

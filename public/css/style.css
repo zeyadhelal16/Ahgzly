@@ -1,0 +1,720 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+:root {
+  --primary: #0fb5ac;
+  --primary-dark: #0a8f88;
+  --navy: #1a2b4a;
+  --bg: #f4f7f9;
+  --card: #ffffff;
+  --text: #24313f;
+  --muted: #6b7a8d;
+  --border: #e3e8ec;
+  --danger: #e5484d;
+  --danger-dark: #c93c40;
+  --booked: #b8c1cb;
+  --shadow: 0 4px 16px rgba(26, 43, 74, 0.08);
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  direction: rtl;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand span {
+  color: var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.nav-links a, .nav-links button {
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: var(--navy);
+  transition: 0.15s;
+}
+
+.nav-links a:hover, .nav-links button:hover {
+  background: var(--bg);
+}
+
+.nav-links .btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.nav-links .btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+/* ---------- Hero / Search ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--navy), #24406b);
+  color: #fff;
+  padding: 46px 20px 70px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+.hero p {
+  color: #cfe0f0;
+  margin: 0 0 26px;
+  font-size: 16px;
+}
+
+.search-box {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-box input, .search-box select {
+  flex: 1;
+  min-width: 160px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--text);
+  background: #fbfcfd;
+}
+
+.search-box button {
+  padding: 12px 26px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.search-box button:hover {
+  background: var(--primary-dark);
+}
+
+/* ---------- Page container ---------- */
+.container {
+  max-width: 1180px;
+  margin: -34px auto 60px;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 30px 0 16px;
+  color: var(--navy);
+}
+
+/* ---------- Doctor Cards ---------- */
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 18px;
+}
+
+.doctor-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  display: flex;
+  gap: 14px;
+  transition: transform 0.15s;
+  cursor: pointer;
+}
+
+.doctor-card:hover {
+  transform: translateY(-3px);
+}
+
+.doctor-card img {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: var(--bg);
+  flex-shrink: 0;
+}
+
+.doctor-card .info h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  color: var(--navy);
+}
+
+.doctor-card .info .specialty {
+  color: var(--primary-dark);
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.doctor-card .info .meta {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.rating {
+  color: #f5a623;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 50px 20px;
+  color: var(--muted);
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Doctor Profile Page ---------- */
+.profile-header {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.profile-header img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+.profile-header h1 {
+  margin: 0 0 4px;
+  color: var(--navy);
+  font-size: 22px;
+}
+
+.price-tag {
+  background: #e6f9f8;
+  color: var(--primary-dark);
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 10px;
+  margin-inline-start: auto;
+  font-size: 15px;
+}
+
+/* Date tabs */
+.date-tabs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 4px 2px 16px;
+}
+
+.date-tab {
+  flex-shrink: 0;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 18px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text);
+  min-width: 90px;
+}
+
+.date-tab .day-name {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.date-tab.active {
+  border-color: var(--primary);
+  background: #e6f9f8;
+  color: var(--primary-dark);
+}
+
+/* Slot grid */
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.slot-btn {
+  padding: 12px 8px;
+  border-radius: 10px;
+  border: 2px solid var(--primary);
+  background: #fff;
+  color: var(--primary-dark);
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.15s;
+}
+
+.slot-btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.slot-btn.booked {
+  border-color: var(--booked);
+  background: #eef1f3;
+  color: #9aa5b1;
+  cursor: not-allowed;
+}
+
+.slot-btn.booked:hover {
+  background: #eef1f3;
+  color: #9aa5b1;
+}
+
+/* ---------- Cards / Panels ---------- */
+.panel {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  color: var(--navy);
+  font-size: 19px;
+}
+
+/* ---------- Forms ---------- */
+.form-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.form-group input, .form-group select {
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  background: #fbfcfd;
+}
+
+.btn {
+  padding: 11px 22px;
+  border-radius: 10px;
+  border: none;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-danger {
+  background: #fdeceb;
+  color: var(--danger);
+}
+
+.btn-danger:hover {
+  background: var(--danger);
+  color: #fff;
+}
+
+.btn-outline {
+  background: #fff;
+  border: 1.5px solid var(--border);
+  color: var(--text);
+}
+
+.btn-outline:hover {
+  border-color: var(--primary);
+  color: var(--primary-dark);
+}
+
+/* ---------- Stats ---------- */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-card .num {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.stat-card .label {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* ---------- Table (bookings list) ---------- */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px 10px;
+  text-align: right;
+  border-bottom: 1px solid var(--border);
+  font-size: 14.5px;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* ---------- Booking list items (My Bookings) ---------- */
+.booking-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.booking-item .details {
+  flex: 1;
+}
+
+.booking-item .details h4 {
+  margin: 0 0 4px;
+  color: var(--navy);
+}
+
+.booking-item .details p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.badge {
+  display: inline-block;
+  background: #e6f9f8;
+  color: var(--primary-dark);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ---------- Modal ---------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 43, 74, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 16px;
+}
+
+.modal-overlay.hidden {
+  display: none;
+}
+
+.modal {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 26px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.modal h3 {
+  margin-top: 0;
+  color: var(--navy);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.modal-actions .btn {
+  flex: 1;
+}
+
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--navy);
+  color: #fff;
+  padding: 13px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  z-index: 200;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  transition: opacity 0.25s;
+  pointer-events: none;
+}
+
+.toast.show {
+  opacity: 1;
+}
+
+.toast.error {
+  background: var(--danger-dark);
+}
+
+/* ---------- Auth form page ---------- */
+.auth-wrap {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.auth-wrap .panel h2 {
+  text-align: center;
+}
+
+.small-link {
+  text-align: center;
+  display: block;
+  margin-top: 14px;
+  color: var(--primary-dark);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ---------- Dashboard Tabs ---------- */
+.dash-tabs {
+  display: flex;
+  gap: 6px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 6px;
+  margin-bottom: 22px;
+}
+
+.dash-tab {
+  flex: 1;
+  text-align: center;
+  padding: 12px 10px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--muted);
+  cursor: pointer;
+  transition: 0.2s;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+}
+
+.dash-tab:hover {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.dash-tab.active {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(15, 181, 172, 0.3);
+}
+
+.dash-section {
+  display: none;
+}
+
+.dash-section.active {
+  display: block;
+}
+
+/* ---------- Bookings Cards ---------- */
+.booking-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.booking-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.booking-card .booking-info {
+  flex: 1;
+  min-width: 200px;
+}
+
+.booking-card .booking-info h4 {
+  margin: 0 0 4px;
+  color: var(--navy);
+  font-size: 16px;
+}
+
+.booking-card .booking-info p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.booking-card .booking-time {
+  text-align: center;
+  background: #e6f9f8;
+  color: var(--primary-dark);
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  min-width: 100px;
+}
+
+.no-data-msg {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+@media (max-width: 640px) {
+  .navbar-inner {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .price-tag {
+    margin-inline-start: 0;
+  }
+  .dash-tabs {
+    flex-direction: column;
+  }
+}
